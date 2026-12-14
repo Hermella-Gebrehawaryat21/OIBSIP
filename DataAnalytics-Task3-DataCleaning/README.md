@@ -1,4 +1,3 @@
-OIBSIP - DATA ANALYTICS
 TASK 3: DATA CLEANING
 
 Watch the project demonstration video here: https://drive.google.com/file/d/1FutNpazk8nlBFf3x34ZuJ8j9hsLl-5FO/view?usp=sharing
@@ -92,4 +91,3 @@ This project demonstrates a systematic data cleaning workflow, including data qu
 The final dataset contains 891 rows and 11 columns, with no missing values or duplicate records. The original passenger records were preserved while the identified data quality issues were addressed.
 
 
-OIBSIP - DATA ANALYTICS
